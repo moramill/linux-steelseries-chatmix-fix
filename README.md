@@ -1,8 +1,8 @@
 # Linux SteelSeries ChatMix Fix
 
-Because there is no official SteelSeries GG app on Linux, SteelSeries Arctis headsets with a physical ChatMix dial expose separate `Game` and `Chat` audio sinks. When moving from Windows to linux I have encountered an issue, where I couldn't use both channels at the same time.
+Because there is no official SteelSeries GG app on Linux, SteelSeries Arctis headsets with a physical ChatMix dial expose separate `Game` and `Chat` audio sinks. When moving from Windows to Linux I have encountered an issue, where I couldn't use both channels at the same time.
 
-This is lightweight, WirePlumber fix your SteelSeries Arctis headset. There is no channels—no background daemons, GUIs, or `sudo` required.
+This is lightweight, WirePlumber fix your SteelSeries Arctis headset.
 
 ## Quick Install
 
@@ -14,8 +14,8 @@ curl -fsSL https://raw.githubusercontent.com/moramill/linux-steelseries-chatmix-
 
 ## Supported Distributions
 
-* **Bazzite** (✅ Confirmed — WirePlumber 0.5+)
-* **Linux Mint (22+)** (✅ Confirmed — WirePlumber 0.4)
+* **Bazzite** (✅ Confirmed - WirePlumber 0.5+)
+* **Linux Mint (22+)** (✅ Confirmed - WirePlumber 0.4)
 * **SteamOS / Steam Deck (3.6+)** (🧪 Testing required)
 * **Fedora / Silverblue / Kinoite / Bluefin / Aurora** (🧪 Testing required)
 * **Arch Linux / CachyOS / Nobara** (🧪 Testing required)
